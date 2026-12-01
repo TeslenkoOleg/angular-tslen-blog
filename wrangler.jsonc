@@ -4,6 +4,6 @@
   "compatibility_date": "2026-11-01",
   "workers_dev": true,
   // Cloudflare serves the site and its certificate; files listed in .assetsignore are not published
-  "routes": [{ "pattern": "blog.t-slen.com/*", "zone_name": "t-slen.com" }],
+  "routes": [{ "pattern": "blog.t-slen.com", "custom_domain": true }],
   "assets": { "directory": "." }
 }
